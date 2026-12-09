@@ -1,0 +1,6 @@
+.git
+.vscode
+target
+out
+data/*
+!data/desi-foods.txt

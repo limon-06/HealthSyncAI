@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160b2e">
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
+  <title>Sleep · HealthSync AI</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/dark.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/logo.svg">
+</head>
+<body>
+  <div class="dash-wrap sleep-page">
+    <div class="page-head">
+      <div>
+        <h1>Sleep</h1>
+        <p>Log your nights and set bedtime and wake-up reminders.</p>
+      </div>
+    </div>
+
+    <section id="ramadan-sleep-note" class="card sleep-ramadan-card" hidden>
+      <div class="card-head"><h2><span class="sleep-heading-icon"><i class="fa-solid fa-moon" aria-hidden="true"></i></span>Ramadan sleep suggestion</h2>
+        <button id="btn-sehri-alarm" class="btn btn-soft btn-sm" type="button">Set sehri alarm</button>
+      </div>
+      <p class="muted small">Plan night sleep plus a 20-30 minute nap in the afternoon.</p>
+      <p id="sehri-alarm-status" class="muted small" hidden></p>
+    </section>
+
+    <div class="grid-2">
+      <div class="card sleep-summary-card">
+        <h2><span class="sleep-heading-icon"><i class="fa-solid fa-cloud-moon" aria-hidden="true"></i></span>Last night</h2>
+        <div class="big-number"><span id="slept">0h 00m</span> <small>/ goal <span id="goal">8</span> h</small></div>
+        <div class="meter sleep"><span id="slept-bar"></span></div>
+        <div class="small muted" id="goal-line"></div>
+        <p class="small muted" style="margin-top:0.6rem">Suggested for your age: <b id="suggest">-</b> (a suggestion, not medical advice)</p>
+      </div>
+
+      <form class="card sleep-log-form" id="log-form">
+        <h2><span class="sleep-heading-icon"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i></span>Log sleep</h2>
+        <div class="field-row three">
+          <div class="field"><label for="bed">Went to bed</label><input id="bed" type="time" value="23:00" required></div>
+          <div class="field"><label for="wake">Woke up</label><input id="wake" type="time" value="07:00" required></div>
+          <div class="field"><label for="quality">Quality</label>
+            <select id="quality"><option value="1">1 – Poor</option><option value="2">2</option><option value="3" selected>3 – OK</option><option value="4">4</option><option value="5">5 – Great</option></select></div>
+        </div>
+        <div class="field"><label for="date">Morning you woke up</label><input id="date" type="date" required></div>
+        <button class="btn btn-block" type="submit">Save sleep</button>
+      </form>
+    </div>
+
+    <div class="grid-2">
+      <div class="card sleep-history-card">
+        <h2><span class="sleep-heading-icon"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>Recent nights</h2>
+        <div id="logs"><div class="skeleton" style="height:4rem"></div></div>
+      </div>
+      <div class="card sleep-schedule-card">
+        <div class="card-head"><h2><span class="sleep-heading-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>Sleep schedule</h2><button id="btn-sched" class="btn btn-soft btn-sm">+ Add</button></div>
+        <div id="schedules"><div class="skeleton" style="height:4rem"></div></div>
+        <p class="muted small" style="margin-top:0.7rem">Alarms ring while this tab is open (allow notifications when asked).</p>
+      </div>
+    </div>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/sleep.js"></script>
+</body>
+</html>

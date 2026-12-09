@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Dark mode. theme.js sets <html data-theme="dark">; this file only swaps colors.
+   It is loaded last so it wins over the light colors in the other files.
+   ========================================================================== */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #a78bfa;
+  --primary-dark: #c4b5fd;
+  --primary-soft: #2a2145;
+  --ink: #ece8f6;
+  --muted: #a69cba;
+  --line: #2e2742;
+  --bg: #0f0b1a;
+  --card: #1a1428;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+  --shadow-hover: 0 16px 38px rgba(0,0,0,.45);
+  --surface-2: #221a35;
+}
+
+html[data-theme="dark"] body::before {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(124,58,237,.22), transparent 19rem),
+    radial-gradient(circle at 92% 18%, rgba(219,39,119,.14), transparent 18rem),
+    radial-gradient(circle at 72% 92%, rgba(8,145,178,.12), transparent 16rem);
+}
+html[data-theme="dark"] a { color: var(--primary-dark); }
+html[data-theme="dark"] .card { border-color: rgba(167,139,250,.12); }
+
+/* surfaces that were plain white */
+html[data-theme="dark"] .btn-ghost,
+html[data-theme="dark"] .field input,
+html[data-theme="dark"] .field select,
+html[data-theme="dark"] .field textarea,
+html[data-theme="dark"] .row-item,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .seg button.active,
+html[data-theme="dark"] .modal,
+html[data-theme="dark"] .split-day,
+html[data-theme="dark"] .bubble.model,
+html[data-theme="dark"] .chat-quick,
+html[data-theme="dark"] .chat-form,
+html[data-theme="dark"] .stepper button,
+html[data-theme="dark"] .sleep-page .day-picker span,
+html[data-theme="dark"] .modal .day-picker span,
+html[data-theme="dark"] .goal-tile,
+html[data-theme="dark"] .ql-chip,
+html[data-theme="dark"] .streak-best {
+  background: var(--card);
+  color: var(--ink);
+  border-color: var(--line);
+}
+html[data-theme="dark"] .btn-ghost:hover,
+html[data-theme="dark"] .ql-chip:hover { background: var(--primary-soft); }
+html[data-theme="dark"] .chip.active { background: var(--primary); color: #160b2e; border-color: var(--primary); }
+html[data-theme="dark"] .modal-head { background: linear-gradient(110deg, #221a35, var(--card)); }
+html[data-theme="dark"] .modal-back { background: rgba(5, 3, 12, .65); }
+html[data-theme="dark"] .chat-log,
+html[data-theme="dark"] .checkin-row,
+html[data-theme="dark"] .female-options,
+html[data-theme="dark"] .nutrition-meals-card .row-item .stepper { background: var(--surface-2); }
+
+html[data-theme="dark"] .macro { background: linear-gradient(145deg, var(--card), var(--primary-soft)); }
+html[data-theme="dark"] .empty,
+html[data-theme="dark"] .nutrition-meals-card #meals > .empty,
+html[data-theme="dark"] .sleep-schedule-card #schedules > .empty {
+  background: linear-gradient(145deg, rgba(124,58,237,.12), rgba(219,39,119,.08));
+  border-color: #3b2f5c;
+}
+html[data-theme="dark"] .calculation-card,
+html[data-theme="dark"] .sleep-summary-card,
+html[data-theme="dark"] .sleep-ramadan-card,
+html[data-theme="dark"] #setup-note,
+html[data-theme="dark"] .ramadan-banner { background: linear-gradient(135deg, var(--card) 55%, #241a3a); color: var(--ink); }
+
+/* soft colored icon tiles: same hue, darker */
+html[data-theme="dark"] .stat-calories .stat-icon,
+html[data-theme="dark"] .calories-tile .goal-tile-icon,
+html[data-theme="dark"] .calorie-heading-icon { background: rgba(249,115,22,.16); color: #fb923c; }
+html[data-theme="dark"] .stat-water .stat-icon,
+html[data-theme="dark"] .water-tile .goal-tile-icon,
+html[data-theme="dark"] .hydration-heading-icon,
+html[data-theme="dark"] .water-goal .goal-icon { background: rgba(56,189,248,.14); color: #38bdf8; }
+html[data-theme="dark"] .stat-workout .stat-icon { background: rgba(34,197,94,.14); color: #4ade80; }
+html[data-theme="dark"] .stat-sleep .stat-icon,
+html[data-theme="dark"] .sleep-tile .goal-tile-icon,
+html[data-theme="dark"] .meals-heading-icon,
+html[data-theme="dark"] .sleep-heading-icon,
+html[data-theme="dark"] .sleep-goal .goal-icon { background: rgba(167,139,250,.16); color: #c4b5fd; }
+html[data-theme="dark"] .stat .meter,
+html[data-theme="dark"] .sleep-summary-card .meter { background: var(--line); }
+
+/* alerts and tags */
+html[data-theme="dark"] .alert-error { background: rgba(239,68,68,.14); color: #fca5a5; }
+html[data-theme="dark"] .alert-success { background: rgba(34,197,94,.14); color: #86efac; }
+html[data-theme="dark"] .alert-info,
+html[data-theme="dark"] .ramadan-safety-box { background: rgba(56,189,248,.12); color: #7dd3fc; }
+html[data-theme="dark"] .overwork-warning { background: rgba(245,158,11,.12); color: #fcd34d; }
+html[data-theme="dark"] .tag.purple { background: rgba(129,140,248,.16); color: #c7d2fe; }
+html[data-theme="dark"] .food-source-badge.desi { background: rgba(34,197,94,.14); color: #86efac; }
+html[data-theme="dark"] .food-source-badge.off { background: rgba(56,189,248,.14); color: #7dd3fc; }
+html[data-theme="dark"] .sleep-page .stars { background: rgba(245,158,11,.14); }
+html[data-theme="dark"] .checkin-good .checkin-status { color: #4ade80; }
+html[data-theme="dark"] .checkin-ok .checkin-status { color: #fbbf24; }
+html[data-theme="dark"] .checkin-low .checkin-status { color: #f87171; }
+
+/* heatmap */
+html[data-theme="dark"] .heatmap i[data-l="1"], html[data-theme="dark"] .legend-scale i[data-l="1"] { background: #3b2a6b; }
+html[data-theme="dark"] .heatmap i[data-l="2"], html[data-theme="dark"] .legend-scale i[data-l="2"] { background: #6d4fc4; }
+html[data-theme="dark"] .heatmap i[data-l="3"], html[data-theme="dark"] .legend-scale i[data-l="3"] { background: #a78bfa; }
+
+/* chat widget (its CSS loads later, so these selectors are more specific) */
+html[data-theme="dark"] .hs-chat-panel { background: var(--card); border-color: var(--line); }
+html[data-theme="dark"] .hs-chat-panel .hs-chat-messages { background: var(--surface-2); }
+html[data-theme="dark"] .hs-chat-panel .hs-chat-quick,
+html[data-theme="dark"] .hs-chat-panel .hs-chat-form { background: var(--card); }
+html[data-theme="dark"] .hs-chat-panel .hs-chat-form input { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
+html[data-theme="dark"] .hs-chat-panel .hs-chat-status { background: var(--card); color: var(--muted); }
+
+/* the login pages */
+html[data-theme="dark"] .auth-switch-pill { background: #2f2650; box-shadow: none; }
+html[data-theme="dark"] .ff input:hover { border-color: #43386a; }
+html[data-theme="dark"] .auth-panel { box-shadow: 0 -12px 30px rgba(0,0,0,.4); }
+html[data-theme="dark"] .caps-warning { color: #fbbf24; }
+
+/* small icon buttons (delete, +/-) */
+html[data-theme="dark"] .icon-btn,
+html[data-theme="dark"] .stepper button { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
+html[data-theme="dark"] .icon-btn.danger { color: #f87171; }
+html[data-theme="dark"] .icon-btn:hover,
+html[data-theme="dark"] .stepper button:hover { background: var(--primary-soft); }
+html[data-theme="dark"] .btn-danger-ghost { border-color: rgba(248,113,113,.35); color: #f87171; }
+html[data-theme="dark"] .btn-danger-ghost:hover { background: rgba(239,68,68,.12); }
+html[data-theme="dark"] .toast { box-shadow: 0 10px 30px rgba(0,0,0,.5); }

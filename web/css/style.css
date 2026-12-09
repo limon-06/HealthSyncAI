@@ -1,0 +1,76 @@
+/* Base styles and design tokens shared by every page */
+:root {
+  --primary: #7c3aed;
+  --primary-dark: #5b21b6;
+  --primary-soft: #ede9fe;
+  --accent: #ec4899;
+  --ink: #251d35;
+  --muted: #756b86;
+  --line: #eee8f4;
+  --bg: #faf8fd;
+  --card: #ffffff;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --grad-brand: linear-gradient(135deg, #7c3aed 0%, #a855f7 55%, #ec4899 100%);
+  --grad-hot: linear-gradient(135deg, #ec4899 0%, #f97316 100%);
+  --grad-cool: linear-gradient(135deg, #8b5cf6 0%, #06b6d4 100%);
+  --grad-progress: linear-gradient(90deg, #7c3aed 0%, #ec4899 60%, #22c55e 100%);
+  --radius: 20px;
+  --shadow: 0 10px 30px rgba(91,33,182,.08);
+  --shadow-hover: 0 16px 38px rgba(91,33,182,.14);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Poppins", "Hind Siliguri", "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 100vh;
+  line-height: 1.5;
+  position: relative;
+  isolation: isolate;
+}
+
+/* Soft color blooms sit behind the interface instead of using extra markup. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(168,85,247,.16), transparent 19rem),
+    radial-gradient(circle at 92% 18%, rgba(236,72,153,.12), transparent 18rem),
+    radial-gradient(circle at 72% 92%, rgba(34,197,94,.10), transparent 16rem),
+    linear-gradient(180deg, rgba(255,255,255,.7), transparent 34rem);
+}
+
+a { color: var(--primary-dark); text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+h1, h2, h3 { line-height: 1.2; font-family: "Montserrat", "Poppins", sans-serif; }
+
+.card { transition: transform .2s, box-shadow .2s; animation: fadeUp .35s ease both; }
+.card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+.btn { min-height: 44px; }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--primary-soft); outline-offset: 2px; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--line) 25%, var(--bg) 50%, var(--line) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+  border-radius: 8px;
+  min-height: 1rem;
+}
+
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

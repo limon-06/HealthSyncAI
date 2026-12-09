@@ -1,0 +1,65 @@
+/* Phones and tablets */
+@media (max-width: 860px) {
+  .dash-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 520px) {
+  /* compact 2 x 2 stat tiles on phones */
+  .dash-grid { grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+  .stat { min-height: 0; padding: 1rem 0.95rem; }
+  .stat-top { margin-bottom: 0.6rem; }
+  .stat-icon { width: 38px; height: 38px; border-radius: 12px; font-size: 0.95rem; }
+  .stat .ring { width: 44px; height: 44px; }
+  .stat .ring span { font-size: 0.62rem; }
+  .stat .label { font-size: 0.68rem; }
+  .stat .value { font-size: 1.45rem; margin: 0.2rem 0 0.5rem; }
+  .stat .hint { font-size: 0.74rem; }
+  .stat .stat-status { font-size: 0.72rem; }
+  .stat a.more { font-size: 0.78rem; padding-top: 0.55rem; }
+  .dash-top p { font-size: 0.88rem; }
+  .dash-top { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+  .checkin-score { flex-wrap: wrap; }
+  .checkin-score small { flex-basis: 100%; margin-left: 0; }
+  .checkin-row { align-items: flex-start; }
+  .week-nav { width: 100%; }
+  .week-nav button { flex: 1; }
+}
+
+@media (max-width: 860px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .goal-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .split-grid { grid-template-columns: repeat(4, 1fr); }
+  .field-row, .field-row.three { grid-template-columns: 1fr; }
+  .row-item { flex-wrap: wrap; }
+}
+
+/* Phones: the top bar keeps only the logo and account buttons; the links move to the bottom tab bar. */
+@media (max-width: 720px) {
+  .topnav {
+    top: 8px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.4rem;
+    min-height: 0;
+    padding: 0.45rem 0.5rem;
+    border-radius: 18px;
+    margin-bottom: 1rem;
+  }
+  .nav-brand-wrap { min-width: 0; }
+  .nav-links { display: none; }
+  .nav-logo { width: 38px; height: 38px; flex-basis: 38px; font-size: 1.05rem; border-radius: 12px; }
+  .nav-wordmark { font-size: 0.98rem; }
+  .theme-toggle { width: 38px; height: 38px; flex-basis: 38px; }
+  .nav-user-pill { min-height: 38px; padding: 0.3rem; max-width: none; }
+  .nav-user-pill #nav-username { display: none; }
+  .nav-avatar { width: 30px; height: 30px; flex-basis: 30px; }
+  .nav-logout { min-height: 38px; width: 38px; padding: 0; justify-content: center; }
+  .nav-logout span { display: none; }
+  .stepper button, .icon-btn, .chip, .seg button { min-width: 44px; min-height: 44px; }
+  .dash-top h1 { font-size: 1.45rem; }
+}
+
+@media (max-width: 360px) {
+  .nav-wordmark b { display: none; }
+}

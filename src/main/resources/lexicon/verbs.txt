@@ -1,0 +1,9 @@
+# Format: canonical=variant1,variant2,... ; entries ending in _future are never logged without confirmation.
+food_past=ate,eat,eaten,had,khaisi,khailam,kheyechi,kheye nilam
+food_future=will eat,going to eat,khabo,khamu,khaibo,khaite chai
+drink_past=drank,drink,drinking,pani khailam,pani kheyechi,jol kheyechi
+drink_future=will drink,going to drink,pani khabo,jol khabo
+sleep_past=slept,sleep,ghumaisi,ghumalam,ghum hoyeche
+sleep_future=will sleep,going to sleep,ghumabo,ghumate jabo
+workout_past=did,did do,done,dilam,dilu,korlam,korsi,korechi,byayam korlam
+workout_future=will do,going to do,korbo,dibo,byayam korbo

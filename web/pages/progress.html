@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160b2e">
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
+  <title>Progress · HealthSync AI</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/dark.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/logo.svg">
+</head>
+<body>
+  <div class="dash-wrap">
+    <div class="page-head">
+      <div>
+        <h1>Progress</h1>
+        <p>Your calories, water and sleep over the week and the month.</p>
+      </div>
+    </div>
+    <section id="weekly-checkin" class="card weekly-checkin">
+      <div class="empty"><span class="muted small">Preparing your weekly check-in…</span><div class="skeleton" style="height:1.2rem;margin:.75rem auto;width:85%"></div></div>
+    </section>
+    <section class="card weight-card">
+      <div class="card-head"><div><h2>Weight trend</h2><p class="muted small">Log today's weight to track your trend over time.</p></div></div>
+      <form id="weight-form" class="weight-form">
+        <div class="field"><label for="weight-date">Date</label><input id="weight-date" type="date" required></div>
+        <div class="field"><label for="weight-kg">Weight (kg)</label><input id="weight-kg" type="number" min="20" max="300" step="0.1" placeholder="e.g. 68.5" required></div>
+        <button class="btn" type="submit">Log weight</button>
+      </form>
+      <div id="weight-chart"><div class="empty"><span class="muted small">Loading your weight history…</span><div class="skeleton" style="height:1.2rem;margin:.75rem auto;width:85%"></div></div></div>
+    </section>
+    <div class="stack" id="charts"><div class="empty"><span class="muted small">Preparing your charts…</span><div class="skeleton" style="height:1.2rem;margin:.75rem auto;width:85%"></div></div></div>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/progress.js"></script>
+</body>
+</html>

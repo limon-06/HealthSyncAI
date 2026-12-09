@@ -1,0 +1,11 @@
+# Format: canonical spelling=common spelling variants.
+bhat=bhaat,ভাত,ভাত
+pani=paani,পানি,পানি
+glass=glash,গ্লাস
+rice=chaal,chawal,চাল
+milk=dudh,doodh,দুধ
+ghum=ghoom,ঘুম
+khaisi=khaisee,khaisiii
+pushup=push-up,push up
+shobji=sobji,সবজি
+khichuri=khichuri,khichuri,খিচুড়ি,খিচুরি

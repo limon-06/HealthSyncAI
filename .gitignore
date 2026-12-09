@@ -1,0 +1,10 @@
+target/
+out/
+.vscode/
+*.class
+*.tmp
+
+# Live user data (accounts, password hashes, meals, chat history) must never be committed.
+# Only the read-only food catalog is part of the source code.
+data/*
+!data/desi-foods.txt

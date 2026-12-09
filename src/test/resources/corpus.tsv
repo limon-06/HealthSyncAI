@@ -1,0 +1,203 @@
+# intent<TAB>message<TAB>action count (including planned)<TAB>food names<TAB>quantities<TAB>minimum kcal<TAB>maximum kcal
+FOOD	I ate 1 plate rice	1	Rice	1 plate	200	200
+FOOD	I had 2 plates bhat	1	Rice	2 plates	400	400
+FOOD	ami dui plate bhat khaisi	1	Rice	2 plates	400	400
+FOOD	ami 1 bowl dal khaisi	1	Dal	1 bowl	180	180
+FOOD	I ate 1 piece roti	1	Roti	1 piece	110	110
+FOOD	2 pieces banana khailam	1	Banana	2 pieces	210	210
+FOOD	I had 3 eggs	1	Boiled egg	3 pieces	234	234
+FOOD	ami 1 glass dudh kheyechi	1	Milk	1 glass	150	150
+FOOD	I ate 1 slice bread	1	Bread	1 slice	80	80
+FOOD	1 plate biriyani khaisi	1	Biryani	1 plate	550	550
+FOOD	I ate 1 piece murgi	1	Chicken curry	1 piece	180	180
+FOOD	ami ek bati daal kheyechi	1	Dal	1 bowl	180	180
+FOOD	I had 1 plate khichuri	1	Khichuri	1 plate	350	350
+FOOD	1 cup cha chini	1	Tea with sugar	1 cup	70	70
+FOOD	I ate 1 piece apple	1	Apple	1 piece	95	95
+FOOD	I had 1 bowl oats	1	Oats	1 bowl	150	150
+FOOD	2 slice pauruti khaisi	1	Bread	2 slices	160	160
+FOOD	ami 1 piece kola khailam	1	Banana	1 piece	105	105
+FOOD	I ate 1 piece bananna	1	Banana	1 piece	105	105
+FOOD	I ate dragonfruit	0	-	-	0	0
+FOOD	I will eat 1 plate rice	1	Rice	1 plate	200	200
+FOOD	ami 2 plate bhat ar 1 piece murgi khaisi	2	Rice;Chicken curry	2 plates;1 piece	580	580
+WATER	I drank 2 glasses of water	1	-	-	0	0
+WATER	drank 3 cups water	1	-	-	0	0
+WATER	ami 2 glass pani kheyechi	1	-	-	0	0
+WATER	dui glass pani khailam	1	-	-	0	0
+WATER	5 cup jol	1	-	-	0	0
+WATER	I had 4 glasses water today	1	-	-	0	0
+WATER	pani kheyechi	1	-	-	0	0
+WATER	please record 3 cups water	1	-	-	0	0
+WATER	ami ek glass pani kheyechi	1	-	-	0	0
+WATER	aj 9 glass pani	1	-	-	0	0
+WATER	log pani 1 cup	1	-	-	0	0
+WATER	I drank 2.5 cups water	0	-	-	0	0
+WATER	water plus 3 glasses	1	-	-	0	0
+WATER	paani kheyechi 4 cup	1	-	-	0	0
+WATER	I drank 10 glasses water	1	-	-	0	0
+WATER	pani 8 glass kheye nilam	1	-	-	0	0
+WATER	ami ২ glass pani kheyechi	1	-	-	0	0
+WATER	I will drink 2 glasses water	1	-	-	0	0
+WATER	I drank 0 cups water	0	-	-	0	0
+WATER	I drank 31 cups water	0	-	-	0	0
+WORKOUT	I did 10 pushups	1	-	-	0	0
+WORKOUT	log 20 squats	1	-	-	0	0
+WORKOUT	ami 15 ta pushup dilam	1	-	-	0	0
+WORKOUT	10 situps korechi	1	-	-	0	0
+WORKOUT	running for 20 minutes	1	-	-	0	0
+WORKOUT	walking 30 minutes today	1	-	-	0	0
+WORKOUT	cycling 5 km	1	-	-	0	0
+WORKOUT	gym workout 45 minutes	1	-	-	0	0
+WORKOUT	dui ta squat korlam	1	-	-	0	0
+WORKOUT	ami 20 pushup korsi	1	-	-	0	0
+WORKOUT	did 12 sit-ups	1	-	-	0	0
+WORKOUT	plank for 2 minutes	1	-	-	0	0
+WORKOUT	aj 15 ta baithak	1	-	-	0	0
+WORKOUT	10 pushupz dilam	1	-	-	0	0
+WORKOUT	please log 8 pushups	1	-	-	0	0
+WORKOUT	I did cycling for 40 minutes	1	-	-	0	0
+WORKOUT	walking 2 km	1	-	-	0	0
+WORKOUT	20 ta situp dilam	1	-	-	0	0
+WORKOUT	I will do 10 pushups	1	-	-	0	0
+WORKOUT	I did pushups	0	-	-	0	0
+SLEEP	I slept 7 hours	1	-	-	0	0
+SLEEP	log 8 hours of sleep	1	-	-	0	0
+SLEEP	ami 7 ghonta ghumaisi	1	-	-	0	0
+SLEEP	dui ghonta ghumalam	1	-	-	0	0
+SLEEP	slept for 6 hours last night	1	-	-	0	0
+SLEEP	ghumaisi 8 ghonta	1	-	-	0	0
+SLEEP	please record 7.5 hours sleep	1	-	-	0	0
+SLEEP	aj 5 ghonta ghum	1	-	-	0	0
+SLEEP	sleep duration 8 hours	1	-	-	0	0
+SLEEP	ghumalam 6 ghonta	1	-	-	0	0
+SLEEP	ghum hoyeche 6 ghonta	1	-	-	0	0
+SLEEP	ami 7 ghonta ghumabo	1	-	-	0	0
+SLEEP	sleep for 9 hours	1	-	-	0	0
+SLEEP	10 hours sleep	1	-	-	0	0
+SLEEP	ami 4 ghonta ghumaisi	1	-	-	0	0
+SLEEP	slept 5 hours	1	-	-	0	0
+SLEEP	ghumabo 8 ghonta	1	-	-	0	0
+SLEEP	log sleep for 7 hours	1	-	-	0	0
+SLEEP	৬ ghonta ghumalam	1	-	-	0	0
+SLEEP	I slept 0 hours	0	-	-	0	0
+GOAL_SET	set my calorie goal to 2500	1	-	-	0	0
+GOAL_SET	set calorie goal to 50	0	-	-	0	0
+GOAL_SET	set water goal to 8	1	-	-	0	0
+GOAL_SET	update sleep goal to 8	1	-	-	0	0
+GOAL_SET	set workout goal to 45	1	-	-	0	0
+GOAL_SET	change calorie goal 2200	1	-	-	0	0
+GOAL_SET	update water goal to 12	1	-	-	0	0
+GOAL_SET	set sleep target to 7	1	-	-	0	0
+GOAL_SET	set exercise target to 30 minutes	1	-	-	0	0
+GOAL_SET	set calorie goal to 7000	0	-	-	0	0
+GOAL_SET	set water goal to 0	0	-	-	0	0
+GOAL_SET	set water goal to 31	0	-	-	0	0
+GOAL_SET	set sleep goal to 3	0	-	-	0	0
+GOAL_SET	set sleep goal to 13	0	-	-	0	0
+GOAL_SET	set workout goal to 4	0	-	-	0	0
+GOAL_SET	set workout goal to 301	0	-	-	0	0
+GOAL_SET	change workout target to 50	1	-	-	0	0
+GOAL_SET	update daily calorie goal to 2600	1	-	-	0	0
+GOAL_SET	make sleep target 7.5 hours	1	-	-	0	0
+GOAL_SET	I want my water goal to be 11 cups	1	-	-	0	0
+QUESTION	How many calories have I eaten today?	0	-	-	0	0
+QUESTION	what is my water total?	0	-	-	0	0
+QUESTION	aj koto calorie khaisi?	0	-	-	0	0
+QUESTION	how much water is left today?	0	-	-	0	0
+QUESTION	amar sleep koto hours hoyeche?	0	-	-	0	0
+QUESTION	what was my workout this week?	0	-	-	0	0
+QUESTION	did I reach my calorie goal?	0	-	-	0	0
+QUESTION	Can you show today's nutrition summary?	0	-	-	0	0
+QUESTION	koto glass pani baki?	0	-	-	0	0
+QUESTION	how many hours did I sleep last night?	0	-	-	0	0
+QUESTION	What should my calorie goal be?	0	-	-	0	0
+QUESTION	how many pushups did I do?	0	-	-	0	0
+QUESTION	amar weekly progress kemon?	0	-	-	0	0
+QUESTION	what food did I log today?	0	-	-	0	0
+QUESTION	dashboard er summary bolo?	0	-	-	0	0
+QUESTION	am I reaching my water goal?	0	-	-	0	0
+QUESTION	what is my current water goal?	0	-	-	0	0
+QUESTION	ghum goal koto ache?	0	-	-	0	0
+QUESTION	ajke pani koto kheyechi?	0	-	-	0	0
+QUESTION	how much dal did I record?	0	-	-	0	0
+TEACH_FOOD	add food homemade soup 1 bowl 180 kcal	0	-	-	0	0
+TEACH_FOOD	add food fresh juice 1 glass 120 kcal	0	-	-	0	0
+TEACH_FOOD	teach food special rice 1 plate 350 kcal	0	-	-	0	0
+TEACH_FOOD	add food lentil stew 1 bowl 210 kcal	0	-	-	0	0
+TEACH_FOOD	add food mango shake 1 glass 200 kcal	0	-	-	0	0
+TEACH_FOOD	teach food grilled tofu 1 piece 140 kcal	0	-	-	0	0
+TEACH_FOOD	add food homemade salad 1 bowl 90 kcal	0	-	-	0	0
+TEACH_FOOD	add food oat bar 1 piece 160 kcal	0	-	-	0	0
+TEACH_FOOD	teach food vegetable roll 1 piece 190 kcal	0	-	-	0	0
+TEACH_FOOD	add food chickpea snack 1 bowl 240 kcal	0	-	-	0	0
+TEACH_FOOD	teach food fish fry 1 piece 230 kcal	0	-	-	0	0
+TEACH_FOOD	add food homemade curry 1 bowl 300 kcal	0	-	-	0	0
+TEACH_FOOD	teach food coconut pudding 1 cup 220 kcal	0	-	-	0	0
+TEACH_FOOD	add food banana bread 1 slice 170 kcal	0	-	-	0	0
+TEACH_FOOD	teach food lentil patties 1 piece 130 kcal	0	-	-	0	0
+TEACH_FOOD	add food baked potato 1 piece 145 kcal	0	-	-	0	0
+TEACH_FOOD	teach food homemade noodles 1 bowl 280 kcal	0	-	-	0	0
+TEACH_FOOD	add food vegetable soup 1 bowl 110 kcal	0	-	-	0	0
+TEACH_FOOD	teach food date cake 1 slice 250 kcal	0	-	-	0	0
+TEACH_FOOD	add food custom paratha 1 piece 290 kcal	0	-	-	0	0
+GREETING	hello	0	-	-	0	0
+GREETING	hi there	0	-	-	0	0
+GREETING	hey HealthSync	0	-	-	0	0
+GREETING	assalamu alaikum	0	-	-	0	0
+GREETING	good morning	0	-	-	0	0
+GREETING	good evening	0	-	-	0	0
+GREETING	hey there	0	-	-	0	0
+GREETING	nomoshkar	0	-	-	0	0
+GREETING	hello dost	0	-	-	0	0
+GREETING	good afternoon	0	-	-	0	0
+GREETING	what's up	0	-	-	0	0
+GREETING	hello friend	0	-	-	0	0
+GREETING	hey assistant	0	-	-	0	0
+GREETING	salam	0	-	-	0	0
+GREETING	hello again	0	-	-	0	0
+GREETING	howdy	0	-	-	0	0
+GREETING	greetings	0	-	-	0	0
+GREETING	hello ji	0	-	-	0	0
+GREETING	oi hello	0	-	-	0	0
+GREETING	ami eshechi hello	0	-	-	0	0
+HELP	help	0	-	-	0	0
+HELP	/help	0	-	-	0	0
+HELP	help please	0	-	-	0	0
+HELP	please help	0	-	-	0	0
+HELP	chat help	0	-	-	0	0
+HELP	help me	0	-	-	0	0
+HELP	help me log my health	0	-	-	0	0
+HELP	help with tracking	0	-	-	0	0
+HELP	need help	0	-	-	0	0
+HELP	show help	0	-	-	0	0
+HELP	show me examples	0	-	-	0	0
+HELP	give me a quick guide	0	-	-	0	0
+HELP	list some examples	0	-	-	0	0
+HELP	explain the commands	0	-	-	0	0
+HELP	help chai	0	-	-	0	0
+HELP	usage guide dao	0	-	-	0	0
+HELP	guide me to log a workout	0	-	-	0	0
+HELP	commands gula bolo	0	-	-	0	0
+HELP	help with food logging	0	-	-	0	0
+HELP	chat agent er help dao	0	-	-	0	0
+OTHER	the weather is nice today	0	-	-	0	0
+OTHER	I need to buy a new phone	0	-	-	0	0
+OTHER	the bus is late again	0	-	-	0	0
+OTHER	my socks are wet	0	-	-	0	0
+OTHER	good food is expensive to buy	0	-	-	0	0
+OTHER	I am studying for my exam	0	-	-	0	0
+OTHER	turn on the bedroom light	0	-	-	0	0
+OTHER	explain Java inheritance	0	-	-	0	0
+OTHER	amar phone er battery kom	0	-	-	0	0
+OTHER	play some music	0	-	-	0	0
+OTHER	I have a meeting tomorrow	0	-	-	0	0
+OTHER	amar bazar e jete hobe	0	-	-	0	0
+OTHER	the garden looks beautiful	0	-	-	0	0
+OTHER	plan a short weekend trip	0	-	-	0	0
+OTHER	my laptop battery is low	0	-	-	0	0
+OTHER	I am tired after work	0	-	-	0	0
+OTHER	the train is delayed today	0	-	-	0	0
+OTHER	I enjoy listening to music	0	-	-	0	0
+OTHER	please summarize this story	0	-	-	0	0
+OTHER	hello world from Python	0	-	-	0	0

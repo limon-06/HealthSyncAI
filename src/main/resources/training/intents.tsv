@@ -1,0 +1,401 @@
+# Intent<TAB>sentence; keep examples varied but plain-text and offline.
+FOOD	I ate rice for lunch
+FOOD	I had eggs this morning
+FOOD	ate 2 plates bhat
+FOOD	ami bhat khaisi
+FOOD	ami dui plate bhat khaisi
+FOOD	adha cup dudh khaisi
+FOOD	murgi curry kheyechi
+FOOD	khichuri khailam
+FOOD	I ate biriyani and dal
+FOOD	had a banana after workout
+FOOD	ate 200 gram chicken
+FOOD	2.5 glass milk
+FOOD	ek bati dal kheyechi
+FOOD	tin piece ruti khaisi
+FOOD	I just had pizza
+FOOD	1 piece kola
+FOOD	ami mach khaisi
+FOOD	ami dim khailam
+FOOD	I ate shobji with bhat
+FOOD	khaisi 1 plate khichuri
+FOOD	ate oats for breakfast
+FOOD	one glass milk after breakfast
+FOOD	2 cup dudh
+FOOD	khaisi 3 ta singara
+FOOD	I had mishti doi
+FOOD	1 cup cha chini
+FOOD	I had a bananna
+FOOD	2 slice pauruti
+FOOD	ek cup dudh khaisi
+FOOD	had 1 glass milk
+FOOD	I ate bhat ar murgi
+FOOD	ami ekta kola khaisi
+FOOD	ajke alu bhorta khaisi
+FOOD	had 250g fish
+FOOD	I ate paratha for breakfast
+FOOD	I finished a bowl of haleem
+FOOD	I ate one piece of dim
+FOOD	I had some shingara
+FOOD	ami doi kheyechi
+FOOD	luchi was my snack
+WATER	I drank 3 glasses of water
+WATER	drank some water
+WATER	log 2 cups of water
+WATER	ami pani khailam
+WATER	ami 3 glash pani kheyechi
+WATER	dui glass pani khailam
+WATER	5 cup jol
+WATER	I had 4 glasses water today
+WATER	pani kheyechi
+WATER	drank 750 ml water
+WATER	please add 1 cup water
+WATER	ami tin glass pani khelam
+WATER	ajke 6 cup pani
+WATER	water intake 8 cups
+WATER	I sipped two glasses of water
+WATER	3 glass water drank
+WATER	pani log koro 2 glass
+WATER	I drank one cup of water
+WATER	7 glash pani khailam
+WATER	track my water 5 cups
+WATER	4 glass jol kheyechi
+WATER	I finished 2 bottles of water
+WATER	please record 3 cups water
+WATER	ami ek glass pani kheyechi
+WATER	aj 9 glass pani
+WATER	log pani 1 cup
+WATER	I drank 2.5 cups water
+WATER	water plus 3 glasses
+WATER	paani kheyechi 4 cup
+WATER	how much water drank is not a question, add 2
+WATER	6 glasses of water added
+WATER	glash pani 3
+WATER	I had a glass of water
+WATER	amake 5 cup pani log koro
+WATER	2 cup jol
+WATER	drank 10 glasses water
+WATER	pani 8 glass kheye nilam
+WATER	add water intake 1 glass
+WATER	water logged 7 cups today
+WATER	ajker pani intake 4 glasses
+WORKOUT	I did 10 pushups
+WORKOUT	log 20 squats
+WORKOUT	ami 15 ta pushup dilam
+WORKOUT	10 situps korechi
+WORKOUT	I ran for 20 minutes
+WORKOUT	walked 30 minutes today
+WORKOUT	cycled 5 km
+WORKOUT	gym workout 45 minutes
+WORKOUT	dui ta squat korlam
+WORKOUT	ami 20 pushup korsi
+WORKOUT	I exercised for 30 minutes
+WORKOUT	did 12 sit-ups
+WORKOUT	I lifted weights for 30 minutes
+WORKOUT	plank for 2 minutes
+WORKOUT	aj 15 ta baithak
+WORKOUT	10 pushupz dilam
+WORKOUT	I completed 3 sets of squats
+WORKOUT	please log 8 pushups
+WORKOUT	byayam korlam 20 minute
+WORKOUT	ran 3 km this morning
+WORKOUT	douraisi 15 minute
+WORKOUT	hatahati korechi 25 minutes
+WORKOUT	I did cycling for 40 minutes
+WORKOUT	20 ta situp dilam
+WORKOUT	gym e 30 minutes exercise
+WORKOUT	please record 12 squats
+WORKOUT	ami 5 minute plank korlam
+WORKOUT	I walked 2 km
+WORKOUT	raning 20 minutes
+WORKOUT	ten pushups done
+WORKOUT	3 reps of squat
+WORKOUT	15 ta push-up korsi
+WORKOUT	I exercised for half an hour
+WORKOUT	weight training 35 min
+WORKOUT	ajke 50 ta jumping jacks
+WORKOUT	add my 20 minutes cycling
+WORKOUT	10 situps dilam
+WORKOUT	I did a 5 minute plank
+WORKOUT	korlam 8 ta squat
+WORKOUT	20 pushups completed
+SLEEP	I slept 7 hours
+SLEEP	log 8 hours of sleep
+SLEEP	ami 7 ghonta ghumaisi
+SLEEP	dui ghonta ghumalam
+SLEEP	slept for 6 hours last night
+SLEEP	ghumaisi 8 ghonta
+SLEEP	please record 7.5 hours sleep
+SLEEP	aj 5 ghonta ghum
+SLEEP	I got a good night's sleep for 9 hours
+SLEEP	ghumalam 6 ghonta
+SLEEP	sleep duration 8 hours
+SLEEP	ami 7 ghonta ghumabo
+SLEEP	I slept only 4 hours
+SLEEP	track my sleep 7 hours
+SLEEP	10 hours of rest last night
+SLEEP	ghum hoyeche 6 ghonta
+SLEEP	I went to bed and slept 8 hours
+SLEEP	ajke 7 hour ghumaisi
+SLEEP	record my 6.5 hours sleep
+SLEEP	ghumaisi 5 ghonta
+SLEEP	I slept around 8 hours
+SLEEP	amar ghum 7 ghonta
+SLEEP	please add 9 hours of sleep
+SLEEP	ghumalam 4 ghonta
+SLEEP	I had 7 hours rest
+SLEEP	how long I slept was 6 hours
+SLEEP	ghumaisi 9 ghonta
+SLEEP	slept 5 hrs
+SLEEP	ami 8 ghonta ghumalam
+SLEEP	log sleep for 7 hours
+SLEEP	I slept 6 hours yesterday
+SLEEP	ghumabo 8 ghonta
+SLEEP	sleep was 5 hours
+SLEEP	track 7 ghonta ghum
+SLEEP	I got 8h sleep
+SLEEP	amar ghum hoyeche 6 hours
+SLEEP	ghumaisi 7 ghonta ajke
+SLEEP	sleep log 9 hours
+SLEEP	I rested for 8 hours
+SLEEP	5 ghonta ghumaisi
+GOAL_SET	set my calorie goal to 2500
+GOAL_SET	change water goal to 10 cups
+GOAL_SET	amar pani goal 12 cup koro
+GOAL_SET	set sleep target to 8 hours
+GOAL_SET	update workout goal to 45 minutes
+GOAL_SET	make my daily calories 2000
+GOAL_SET	water goal 9 cups set koro
+GOAL_SET	I want a calorie target of 2200
+GOAL_SET	sleep goal 7 ghonta koro
+GOAL_SET	set exercise target to 30 minutes
+GOAL_SET	change my daily water goal
+GOAL_SET	amar calorie goal 1800 koro
+GOAL_SET	update my sleep target to 8.5
+GOAL_SET	set my water target at 12
+GOAL_SET	make workout goal 60 min
+GOAL_SET	please change calorie goal to 2300
+GOAL_SET	goal set koro pani 8 glass
+GOAL_SET	I want to update my sleep goal
+GOAL_SET	set daily exercise minutes goal 40
+GOAL_SET	my new calorie goal should be 2100
+GOAL_SET	pani goal 10 cup korte chai
+GOAL_SET	change workout target to 50
+GOAL_SET	set calories goal 1900
+GOAL_SET	update water goal at 7 cups
+GOAL_SET	amar ghum goal 8 hours koro
+GOAL_SET	make the sleep target 7.5 hours
+GOAL_SET	set my exercise goal to 35 minutes
+GOAL_SET	calorie target change koro 2400
+GOAL_SET	I want my water goal to be 11 cups
+GOAL_SET	workout goal 25 minute set
+GOAL_SET	update daily calorie goal 2600
+GOAL_SET	set pani target 9 cups
+GOAL_SET	sleep goal change to 8
+GOAL_SET	make my workout target 55 minutes
+GOAL_SET	please set my calorie goal at 2000
+GOAL_SET	goal update: water 8 cups
+GOAL_SET	amar daily goal calories 2200
+GOAL_SET	set target sleep 7 hours
+GOAL_SET	change my workout minutes goal to 40
+GOAL_SET	pani goal update kore 12
+QUESTION	How many calories have I eaten today?
+QUESTION	what is my water total
+QUESTION	aj koto calorie khaisi?
+QUESTION	how much water is left today?
+QUESTION	amar sleep koto hours hoyeche?
+QUESTION	what was my workout this week?
+QUESTION	did I reach my calorie goal
+QUESTION	Can you show today's nutrition summary?
+QUESTION	koto glass pani baki
+QUESTION	how many hours did I sleep last night?
+QUESTION	What should my calorie goal be?
+QUESTION	aj koto calorie khaisi
+QUESTION	how many pushups did I do
+QUESTION	amar weekly progress kemon
+QUESTION	what food did I log today
+QUESTION	dashboard er summary bolo
+QUESTION	am I reaching my water goal
+QUESTION	what is my current water goal
+QUESTION	ghum goal koto ache?
+QUESTION	how many workouts this month
+QUESTION	is my sleep improving
+QUESTION	ajke pani koto kheyechi
+QUESTION	Can you tell me my remaining calories?
+QUESTION	amar ajker meal total koto
+QUESTION	what did I eat yesterday
+QUESTION	koto ghonta ghumaisi last night
+QUESTION	how many cups of water today
+QUESTION	koto pani log hoyeche aj
+QUESTION	ki amar sleep goal bhalo ache
+QUESTION	how many calories are in my log
+QUESTION	aj koto calorie khaisi
+QUESTION	what is my workout goal
+QUESTION	am I meeting my sleep goal
+QUESTION	amar weight progress kemon
+QUESTION	how much dal did I record
+QUESTION	koto glass water log hoyeche
+QUESTION	what was my sleep quality
+QUESTION	show my nutrition totals
+QUESTION	how many minutes did I work out
+QUESTION	ki amar calorie goal thik ache
+TEACH_FOOD	teach food biriyani 1 plate 450 kcal
+TEACH_FOOD	add food dal 1 bowl 180 kcal
+TEACH_FOOD	please teach me a new food
+TEACH_FOOD	learn this food: homemade pitha
+TEACH_FOOD	food lesson paratha 1 piece 260 calories
+TEACH_FOOD	add food biriyani 1 plate 450 kcal protein 20
+TEACH_FOOD	ami tomake notun khabar shekhabo
+TEACH_FOOD	teach me how many calories in my recipe
+TEACH_FOOD	save custom food named special curry
+TEACH_FOOD	teach food chicken roll 1 piece 350 kcal
+TEACH_FOOD	add a food definition for my homemade soup
+TEACH_FOOD	learn this meal with its nutrition values
+TEACH_FOOD	food ta shikhe nao: special bhorta
+TEACH_FOOD	teach me this recipe's calories and macros
+TEACH_FOOD	add food mishti doi 1 cup 190 kcal protein 6
+TEACH_FOOD	I want to teach you a food
+TEACH_FOOD	remember my homemade biryani recipe
+TEACH_FOOD	teach food mango shake 1 glass 200 kcal
+TEACH_FOOD	learn my custom snack nutrition
+TEACH_FOOD	save this as a taught food item
+TEACH_FOOD	ami notun food add kore shikhate chai
+TEACH_FOOD	add food special khichuri 1 plate 400 kcal
+TEACH_FOOD	food teach koro: vegetable roll
+TEACH_FOOD	please remember a new meal and its kcal
+TEACH_FOOD	teach me this food's protein and carbs
+TEACH_FOOD	add food homemade dal 1 bowl 220 calories
+TEACH_FOOD	I need to teach a custom recipe
+TEACH_FOOD	amar recipe ta food database e shikhao
+TEACH_FOOD	learn nutrition for my special paratha
+TEACH_FOOD	teach food jilapi 1 piece 150 kcal
+TEACH_FOOD	save my recipe as custom food with macros
+TEACH_FOOD	ami food teach korte chai
+TEACH_FOOD	add food special doi 1 cup 210 kcal
+TEACH_FOOD	remember this food for my account
+TEACH_FOOD	teach me to recognize homemade haleem
+TEACH_FOOD	add a custom food entry for my lunch
+TEACH_FOOD	food er calories shekhao
+TEACH_FOOD	teach food alu bhorta 1 spoon 45 kcal
+TEACH_FOOD	please store my own recipe nutrition
+TEACH_FOOD	new food shikhao 1 plate 300 kcal
+GREETING	hello
+GREETING	hi there
+GREETING	hey HealthSync
+GREETING	assalamu alaikum
+GREETING	assalamu alaikum bondhu
+GREETING	hello, how are you
+GREETING	hey there
+GREETING	hi ami ekhane
+GREETING	good morning
+GREETING	good evening
+GREETING	hello coach
+GREETING	ki obostha
+GREETING	hey
+GREETING	yo how is it going
+GREETING	nomoshkar
+GREETING	hello dost
+GREETING	hi HealthSync AI
+GREETING	good afternoon
+GREETING	what's up
+GREETING	hello friend
+GREETING	hey assistant
+GREETING	assalamualaikum
+GREETING	hi, I am back
+GREETING	hello again
+GREETING	howdy
+GREETING	salam
+GREETING	ami eshechi hello
+GREETING	hey there buddy
+GREETING	greetings
+GREETING	hi how are things
+GREETING	hello ji
+GREETING	oi hello
+GREETING	hey HealthSync AI, kemon acho
+GREETING	hi friend, bhalo acho
+GREETING	hello again my coach
+GREETING	assalamu alaikum, kemon aso
+GREETING	hey I am here
+GREETING	good day
+GREETING	hi there coach
+GREETING	hello hello
+HELP	help
+HELP	/help
+HELP	what can you do
+HELP	show me examples
+HELP	how do I use this chat
+HELP	help me log my health
+HELP	ki ki korte paro
+HELP	explain the commands
+HELP	show available chat options
+HELP	help chai
+HELP	how to record food and water
+HELP	give me a quick guide
+HELP	what messages can I send
+HELP	help please
+HELP	chat agent er help dao
+HELP	list some examples
+HELP	how can you help me
+HELP	tell me the supported commands
+HELP	guide me to log a workout
+HELP	ami kivabe use korbo
+HELP	show the help menu
+HELP	need instructions
+HELP	what should I type
+HELP	help with food logging
+HELP	usage guide dao
+HELP	help me understand the chat
+HELP	give examples for Banglish
+HELP	how can I record a workout
+HELP	commands gula bolo
+HELP	what are your features
+HELP	please explain how this works
+HELP	help me set a goal
+HELP	show me how to log sleep
+HELP	chat help
+HELP	amar help lagbe
+HELP	list examples for water
+HELP	can you give instructions
+HELP	how can I record exercise
+HELP	help korte parba
+HELP	show examples of goals
+OTHER	the weather is nice today
+OTHER	I need to buy a new phone
+OTHER	tell me a joke
+OTHER	how to learn piano
+OTHER	write a poem about rain
+OTHER	ami movie dekhte chai
+OTHER	the bus is late again
+OTHER	please translate this sentence
+OTHER	what time is it
+OTHER	my socks are wet
+OTHER	good food is expensive to buy
+OTHER	I am studying for my exam
+OTHER	ajke brishti hobe naki
+OTHER	turn on the bedroom light
+OTHER	who won the football match
+OTHER	explain Java inheritance
+OTHER	amar phone er battery kom
+OTHER	play some music
+OTHER	what is two plus two
+OTHER	I have a meeting tomorrow
+OTHER	order a taxi for me
+OTHER	please summarize this story
+OTHER	how do I fix a flat tire
+OTHER	ami bazar e jabo
+OTHER	the garden needs watering
+OTHER	plan a short weekend trip
+OTHER	help me write a school essay
+OTHER	where is the nearest library
+OTHER	hello world from Python
+OTHER	what movie should I watch
+OTHER	ami gaan shunte chai
+OTHER	please set an alarm for six
+OTHER	how to learn guitar
+OTHER	translate ami bhalo achi
+OTHER	tell me about the moon
+OTHER	what day is the holiday
+OTHER	my shoes are wet
+OTHER	plan a weekend trip
+OTHER	hello world from Java
+OTHER	I forgot my umbrella

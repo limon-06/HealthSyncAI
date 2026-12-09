@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160b2e">
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/dark.css">
+  <title>Log in · HealthSync AI</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/logo.svg">
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <!-- Left: what makes HealthSync different, shown as a live demo -->
+    <section class="auth-hero" aria-label="About HealthSync AI">
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+      <a class="hero-brand" href="/">
+        <span class="hero-logo"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></span>
+        <span>HealthSync <b>AI</b></span>
+      </a>
+
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="pulse-dot" aria-hidden="true"></span> Built for Bangladesh</p>
+        <h2 class="hero-title">Your health,<br><span class="grad-text">in your language.</span></h2>
+        <p class="hero-sub">Log meals, water, workouts and sleep by simply typing in English, বাংলা or Banglish.</p>
+      </div>
+
+      <div class="hero-stage">
+        <div class="demo-chat" aria-hidden="true">
+          <div class="demo-head"><span class="demo-avatar"><i class="fa-solid fa-robot"></i></span><div><b>HealthSync Coach</b><small>online</small></div></div>
+          <div class="demo-body">
+            <div class="demo-bubble user" id="demo-user"></div>
+            <div class="demo-replies" id="demo-replies"></div>
+          </div>
+        </div>
+
+        <div class="ring-card" aria-hidden="true">
+          <svg viewBox="0 0 120 120" class="rings">
+            <circle class="track" cx="60" cy="60" r="50"/><circle class="ring r1" cx="60" cy="60" r="50" pathLength="100"/>
+            <circle class="track" cx="60" cy="60" r="38"/><circle class="ring r2" cx="60" cy="60" r="38" pathLength="100"/>
+            <circle class="track" cx="60" cy="60" r="26"/><circle class="ring r3" cx="60" cy="60" r="26" pathLength="100"/>
+          </svg>
+          <ul class="ring-legend">
+            <li><i class="dot d1"></i>Food</li>
+            <li><i class="dot d2"></i>Water</li>
+            <li><i class="dot d3"></i>Sleep</li>
+          </ul>
+        </div>
+      </div>
+
+      <ul class="hero-pills">
+        <li><i class="fa-solid fa-bowl-rice" aria-hidden="true"></i> 75+ desi foods</li>
+        <li><i class="fa-solid fa-moon" aria-hidden="true"></i> Ramadan mode</li>
+        <li><i class="fa-solid fa-microchip" aria-hidden="true"></i> No external AI</li>
+      </ul>
+    </section>
+
+    <!-- Right: the form -->
+    <section class="auth-panel" aria-labelledby="auth-title">
+      <div class="auth-panel-inner">
+        <nav class="auth-switch" aria-label="Choose login or sign up">
+          <a class="active" href="/pages/login.html" aria-current="page">Log in</a>
+          <a href="/pages/signup.html">Sign up</a>
+          <span class="auth-switch-pill" aria-hidden="true"></span>
+        </nav>
+
+        <h1 id="auth-title">Welcome back <span class="wave" aria-hidden="true">👋</span></h1>
+        <p class="sub">Pick up where you left off. Your streak is waiting.</p>
+
+        <div id="message" class="alert" role="alert"></div>
+
+        <form id="auth-form" data-mode="login" novalidate>
+          <div class="ff">
+            <i class="fa-solid fa-at ff-icon" aria-hidden="true"></i>
+            <input id="username" name="username" autocomplete="username" placeholder=" " required autocapitalize="none" spellcheck="false">
+            <label for="username">Username</label>
+          </div>
+          <div class="ff">
+            <i class="fa-solid fa-lock ff-icon" aria-hidden="true"></i>
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder=" " required>
+            <label for="password">Password</label>
+            <button class="password-toggle" type="button" data-toggle-password="password" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <p class="caps-warning" id="caps-warning" hidden><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Caps Lock is on</p>
+
+          <button class="auth-submit" type="submit">
+            <span class="label">Log in</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <p class="switch">New to HealthSync? <a href="/pages/signup.html">Create a free account</a></p>
+      </div>
+      <button class="theme-toggle auth-theme" type="button" data-theme-toggle aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+    </section>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

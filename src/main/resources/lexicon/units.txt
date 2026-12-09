@@ -1,0 +1,14 @@
+# Format: canonical unit=English, Banglish, or Bangla-script variants.
+plate=plate,plates,plet,pate,প্লেট
+bowl=bowl,bowls,bati,baati,বাটি
+piece=piece,pieces,pcs,tukra,টুকরা,পিস
+cup=cup,cups,কাপ
+glass=glass,glasses,glash,গ্লাস
+spoon=spoon,spoons,chamoch,চামচ
+slice=slice,slices,স্লাইস
+counter=ta,ti,টা,টি
+kg=kg,kgs,kilogram,kilograms,কেজি
+g=g,gram,grams,gm,gms,গ্রাম
+hour=hour,hours,hr,hrs,ghonta,ঘন্টা,ঘণ্টা
+minute=minute,minutes,min,mins,মিনিট
+km=km,kilometer,kilometers,kilometre,kilometres,কিমি

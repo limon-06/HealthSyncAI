@@ -1,0 +1,9 @@
+# Format: canonical exercise=English and Banglish variants.
+Push-up=push-up,push up,pushup,pushups,পুশআপ
+Squat=squat,squats,baithak,বৈঠক
+Sit-up=sit-up,sit up,situp,situps,সিটআপ
+Running=run,running,dour,dourano,douraisi,douraisi,দৌড়,দৌড়,দৌড়ানো
+Walking=walk,walking,hata,hatahati,হাঁটা
+Cycling=cycle,cycling,cycled,bike,biking,saikel,সাইকেল চালানো
+Plank=plank,planks
+Gym=gym,workout,exercise,byayam,bayam,ব্যায়াম,ব্যায়াম

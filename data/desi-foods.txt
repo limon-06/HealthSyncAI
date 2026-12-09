@@ -1,0 +1,75 @@
+d001|Plain Rice (Bhat)|ভাত|bhat,rice,chal,vat|Staple|1 plate (200g)|200|260|5|57|0.5|lunch,dinner,veg|approx
+d002|Roti (Atta)|রুটি|ruti,chapati,roti|Staple|1 piece (40g)|40|110|3.5|20|1.5|breakfast,dinner,sehri,veg|approx
+d003|Paratha|পরোটা|porota,parata,paratha|Staple|1 piece (80g)|80|260|5|36|10|breakfast,sehri,veg|approx
+d004|Luchi|লুচি|luchi,puri|Staple|1 piece (30g)|30|110|2|14|5|breakfast,veg|approx
+d005|Khichuri|খিচুড়ি|khichuri,khichdi,khichri|Staple|1 plate (250g)|250|380|12|55|12|lunch,dinner,sehri,veg|approx
+d006|Polao|পোলাও|polao,pulao,pilaf|Staple|1 plate (200g)|200|370|6|55|14|lunch,dinner,veg|approx
+d007|Chicken Biriyani|চিকেন বিরিয়ানি|biriyani,biryani,chicken biriyani|Staple|1 plate (300g)|300|550|25|65|20|lunch,dinner,highprotein|approx
+d008|Kacchi Biriyani|কাচ্চি বিরিয়ানি|kacchi,kacchi biriyani,mutton biriyani|Staple|1 plate (300g)|300|650|28|68|27|lunch,dinner,highprotein|approx
+d009|Beef Tehari|তেহারি|tehari,beef tehari|Staple|1 plate (300g)|300|620|24|68|28|lunch,dinner,highprotein|approx
+d010|Muri (Puffed Rice)|মুড়ি|muri,puffed rice|Staple|1 cup (20g)|20|75|1.5|16|0.3|snack,iftar,veg|approx
+d011|Chira (Flattened Rice)|চিড়া|chira,flattened rice,poha|Staple|1 cup (40g dry)|40|145|2.5|32|0.5|breakfast,snack,iftar,veg|approx
+d012|Bread Slice|পাউরুটি|pauruti,bread,white bread|Staple|1 slice (30g)|30|80|2.5|15|1|breakfast,sehri,veg|approx
+d013|Masoor Dal|মসুর ডাল|masoor dal,dal,daal,lentil|Dal & Veg|1 bati (150g)|150|140|9|20|3|lunch,dinner,sehri,veg,highprotein|approx
+d014|Mug Dal|মুগ ডাল|mug dal,moong dal,mung dal|Dal & Veg|1 bati (150g)|150|140|9|19|3|lunch,dinner,sehri,veg,highprotein|approx
+d015|Chola Dal|ছোলার ডাল|chola dal,cholar dal,chana dal|Dal & Veg|1 bati (150g)|150|170|9|24|4.5|lunch,dinner,veg,highprotein|approx
+d016|Aloo Bhorta|আলু ভর্তা|aloo bhorta,alu vorta,potato mash|Dal & Veg|1 bati (100g)|100|130|2|20|5|lunch,dinner,veg|approx
+d017|Begun Bhorta|বেগুন ভর্তা|begun bhorta,brinjal bhorta,eggplant bhorta|Dal & Veg|1 bati (100g)|100|90|2|8|6|lunch,dinner,veg|approx
+d018|Shutki Bhorta|শুটকি ভর্তা|shutki bhorta,dry fish bhorta|Dal & Veg|1 tbsp (50g)|50|110|10|3|6|lunch,dinner,highprotein|approx
+d019|Mixed Vegetable Curry|মিক্স সবজি|mixed sobji,sabji,mixed veg,torkari|Dal & Veg|1 bati (150g)|150|110|3|13|5|lunch,dinner,veg,lowcal|approx
+d020|Lal Shak Bhaji|লাল শাক ভাজি|lal shak,shak bhaji,spinach|Dal & Veg|1 bati (100g)|100|70|3|5|4.5|lunch,dinner,veg,lowcal|approx
+d021|Lau Ghonto|লাউ ঘন্ট|lau,lau ghonto,bottle gourd|Dal & Veg|1 bati (150g)|150|90|2|10|4.5|lunch,dinner,veg,lowcal|approx
+d022|Potol Bhaji|পটল ভাজি|potol,potol bhaji,pointed gourd|Dal & Veg|1 bati (100g)|100|95|2|7|6.5|lunch,dinner,veg|approx
+d023|Dherosh Bhaji|ঢেঁড়স ভাজি|dherosh,bhindi,okra|Dal & Veg|1 bati (100g)|100|85|2|8|5|lunch,dinner,veg,lowcal|approx
+d024|Cucumber Salad (Shosha)|শসা সালাদ|shosha,cucumber,salad|Dal & Veg|1 bowl (100g)|100|16|0.7|3.6|0.1|lunch,dinner,iftar,veg,lowcal|approx
+d025|Ilish Bhaja (Fried Hilsa)|ইলিশ ভাজা|ilish bhaja,hilsa fry,ilish|Fish & Meat|1 piece (80g)|80|210|17|0|15|lunch,dinner,highprotein|approx
+d026|Ilish Jhol (Hilsa Curry)|ইলিশ ঝোল|ilish jhol,hilsa curry|Fish & Meat|1 piece (100g)|100|240|18|2|18|lunch,dinner,highprotein|approx
+d027|Rui Macher Jhol|রুই মাছের ঝোল|rui,rui mach,rohu curry,fish curry|Fish & Meat|1 piece (100g)|100|150|17|2|8|lunch,dinner,highprotein|approx
+d028|Pangas Fish Curry|পাঙ্গাস মাছ|pangas,pangash,pangas curry|Fish & Meat|1 piece (100g)|100|170|14|2|12|lunch,dinner,highprotein|approx
+d029|Mola Mach Bhaja (Small Fish)|মলা মাছ ভাজা|mola,mola mach,small fish|Fish & Meat|1 serving (50g)|50|110|10|1|7|lunch,dinner,highprotein|approx
+d030|Chingri Malaikari|চিংড়ি মালাইকারি|chingri,prawn,shrimp,malaikari|Fish & Meat|1 serving (150g)|150|260|18|6|18|lunch,dinner,highprotein|approx
+d031|Chicken Curry (Murgir Jhol)|মুরগির ঝোল|murgir jhol,chicken curry,murgi|Fish & Meat|1 serving (150g)|150|230|22|4|14|lunch,dinner,highprotein|approx
+d032|Chicken Roast (Biye Barir Style)|চিকেন রোস্ট|chicken roast,roast|Fish & Meat|1 piece (120g)|120|300|22|6|20|lunch,dinner,highprotein|approx
+d033|Beef Bhuna (Gorur Bhuna)|গরুর ভুনা|gorur bhuna,beef bhuna,beef curry,gorur mangsho|Fish & Meat|1 serving (120g)|120|330|27|4|23|lunch,dinner,highprotein|approx
+d034|Mutton Curry (Khashir Mangsho)|খাসির মাংস|khashi,mutton,khashir mangsho|Fish & Meat|1 serving (120g)|120|310|24|4|22|lunch,dinner,highprotein|approx
+d035|Egg Curry (Dim Bhuna)|ডিম ভুনা|dim bhuna,egg curry,dim torkari|Fish & Meat|1 egg + gravy (100g)|100|170|9|4|13|lunch,dinner,highprotein|approx
+d036|Boiled Egg (Dim Sheddho)|সেদ্ধ ডিম|dim sheddho,boiled egg,egg|Fish & Meat|1 egg (50g)|50|75|6.3|0.6|5|breakfast,sehri,snack,highprotein,lowcal|approx
+d037|Omelette (Dim Bhaja)|ডিম ভাজা|dim bhaja,omelette,omelet,fried egg|Fish & Meat|1 egg (60g)|60|120|7|1|10|breakfast,sehri,highprotein|approx
+d038|Fuchka|ফুচকা|fuchka,phuchka,golgappa,panipuri|Street Food|6 pieces (150g)|150|260|6|40|8|snack,veg|approx
+d039|Chotpoti|চটপটি|chotpoti,chatpati,chotpoti plate|Street Food|1 plate (200g)|200|280|10|42|8|snack,iftar,veg|approx
+d040|Samosa|সমুচা|samosa,shamucha,somucha|Street Food|1 piece (60g)|60|160|3|17|9|snack,iftar,veg|approx
+d041|Singara|সিঙ্গারা|singara,singada|Street Food|1 piece (70g)|70|180|3|20|10|snack,iftar,veg|approx
+d042|Jhalmuri|ঝালমুড়ি|jhalmuri,jhal muri,muri mix|Street Food|1 packet (60g)|60|180|4|28|6|snack,iftar,veg|approx
+d043|Piyaju|পেঁয়াজু|piyaju,peyaju,onion fritter|Iftar|3 pieces (60g)|60|170|4|14|11|iftar,snack,veg|approx
+d044|Beguni|বেগুনি|beguni,eggplant fritter|Iftar|2 pieces (60g)|60|150|2|12|10|iftar,snack,veg|approx
+d045|Alur Chop|আলুর চপ|alur chop,alu chop,potato chop|Iftar|1 piece (60g)|60|150|3|18|7.5|iftar,snack,veg|approx
+d046|Dal Puri|ডালপুরি|dal puri,dalpuri|Street Food|1 piece (50g)|50|170|4|22|7|breakfast,snack,veg|approx
+d047|Haleem|হালিম|haleem,halim|Iftar|1 bowl (250g)|250|380|22|35|17|iftar,dinner,highprotein|approx
+d048|Jilapi|জিলাপি|jilapi,jalebi,jilebi|Iftar|2 pieces (50g)|50|190|1|32|7|iftar,snack,veg,sweet|approx
+d049|Chola Boot (Boiled Chickpeas)|ছোলা বুট|chola,chola boot,chickpea,boot|Iftar|1 bowl (100g)|100|165|9|27|2.7|iftar,sehri,snack,veg,highprotein|approx
+d050|Khejur (Dates)|খেজুর|khejur,dates,date|Iftar|3 pieces (30g)|30|85|0.6|23|0.1|iftar,sehri,snack,veg|approx
+d051|Sharbat (Rooh Afza Style)|শরবত|shorbot,sharbat,sherbet,rooh afza|Iftar|1 glass (250ml)|250|110|0|27|0|iftar,veg,sweet|approx
+d052|Lebur Shorbot (Lemonade)|লেবুর শরবত|lebur shorbot,lemonade,lemon water|Iftar|1 glass (250ml)|250|80|0|20|0|iftar,snack,veg|approx
+d053|Doi Chira|দই চিড়া|doi chira,curd flattened rice|Iftar|1 bowl (200g)|200|280|8|48|6|iftar,sehri,breakfast,veg|approx
+d054|Banana (Kola)|কলা|kola,banana,sagor kola|Fruit|1 medium (100g)|100|90|1|23|0.3|snack,iftar,sehri,veg|approx
+d055|Mango (Aam)|আম|aam,mango|Fruit|1 cup (165g)|165|100|1.4|25|0.6|snack,iftar,veg|approx
+d056|Papaya (Pepe)|পেঁপে|pepe,papaya|Fruit|1 cup (150g)|150|60|0.7|15|0.4|snack,iftar,breakfast,veg,lowcal|approx
+d057|Guava (Peyara)|পেয়ারা|peyara,guava|Fruit|1 medium (100g)|100|68|2.6|14|1|snack,iftar,veg,lowcal|approx
+d058|Watermelon (Tormuj)|তরমুজ|tormuj,watermelon|Fruit|1 cup (150g)|150|45|0.9|11|0.2|snack,iftar,veg,lowcal|approx
+d059|Jackfruit (Kanthal)|কাঁঠাল|kanthal,jackfruit,jack fruit|Fruit|1 cup (165g)|165|155|2.8|38|0.4|snack,veg|approx
+d060|Mishti Doi|মিষ্টি দই|mishti doi,sweet yogurt,sweet curd|Sweets & Drinks|1 bati (100g)|100|150|4|22|5|snack,iftar,veg,sweet|approx
+d061|Rosogolla|রসগোল্লা|rosogolla,roshogolla,rasgulla|Sweets & Drinks|1 piece (50g)|50|110|2.5|22|1.5|snack,veg,sweet|approx
+d062|Sandesh|সন্দেশ|sandesh,sondesh|Sweets & Drinks|1 piece (30g)|30|90|3|13|3|snack,veg,sweet|approx
+d063|Payesh (Rice Pudding)|পায়েস|payesh,kheer,rice pudding|Sweets & Drinks|1 bowl (150g)|150|250|6|38|8|snack,veg,sweet|approx
+d064|Sweet Lassi|লাচ্ছি|lassi,lachchi,sweet lassi|Sweets & Drinks|1 glass (250ml)|250|220|7|34|6|snack,iftar,sehri,veg|approx
+d065|Milk Tea (Dudh Cha, with sugar)|দুধ চা|dudh cha,cha,tea,milk tea|Sweets & Drinks|1 cup (150ml)|150|75|2|11|2.5|breakfast,snack,veg|approx
+d066|Red Tea (Lal Cha, with sugar)|লাল চা|lal cha,red tea,black tea|Sweets & Drinks|1 cup (150ml)|150|35|0|9|0|breakfast,snack,veg,lowcal|approx
+d067|Plain Yogurt (Tok Doi)|টক দই|doi,tok doi,yogurt,curd,dahi|Sweets & Drinks|1 bati (100g)|100|65|3.5|5|3.5|breakfast,sehri,snack,veg,highprotein|approx
+d068|Milk (Dudh)|দুধ|dudh,milk,gorur dudh|Sweets & Drinks|1 glass (250ml)|250|150|8|12|8|breakfast,sehri,snack,veg,highprotein|approx
+d069|Dab Water (Coconut Water)|ডাবের পানি|dab,dabh,coconut water|Sweets & Drinks|1 glass (250ml)|250|45|0.5|11|0|iftar,snack,veg,lowcal|approx
+d070|Sugarcane Juice (Akher Rosh)|আখের রস|akher rosh,sugarcane,sugarcane juice|Sweets & Drinks|1 glass (250ml)|250|180|0|45|0|snack,iftar,veg,sweet|approx
+d071|Bhapa Pitha|ভাপা পিঠা|bhapa pitha,steamed rice cake|Pitha|1 piece (60g)|60|140|2|28|2.5|breakfast,snack,veg|approx
+d072|Patishapta Pitha|পাটিসাপটা|patishapta,patishapta pitha|Pitha|1 piece (50g)|50|130|2|20|5|snack,veg|approx
+d073|Chitoi Pitha|চিতই পিঠা|chitoi,chitoi pitha|Pitha|2 pieces (60g)|60|100|2|21|0.5|breakfast,veg|approx
+d074|Peanuts (Badam)|চিনাবাদাম|badam,chinabadam,peanut,groundnut|Snack|1 handful (30g)|30|170|7.5|5|14|snack,sehri,veg,highprotein|approx
+d075|Oats with Milk|ওটস দুধ|oats,oatmeal,oats with milk|Breakfast|1 bowl (250g)|250|230|9|33|6|breakfast,sehri,veg|approx

@@ -1,0 +1,7 @@
+# Format: canonical=variants. "ignore" is removed only from food quantity prefixes.
+ignore=i,ami,aj,ajke,ekhon,amar,please,some,my,of,ki,na,hoyeche
+and=and,ar,ebong
+then=then,tarpor
+with=with,shathe,sathe,diye
+counter=ta,ti,টা,টি
+negation=no,not,never,na,nai,noy,না,নাই,নয়,নয়
